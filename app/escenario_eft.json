@@ -1,0 +1,23 @@
+{
+  "_descripcion": "Parámetros de referencia de la EFT, alineados con post-mortem-eft.md. Las claves que empiezan con _ se ignoran. Si el docente publica otro post-mortem, ajusta estos valores.",
+  "rps": 20,
+  "normal_s": 180,
+  "incidente_s": 480,
+  "recuperacion_s": 180,
+  "rampa_s": 120,
+  "tasa_5xx_base": 0.005,
+  "tasa_5xx_incidente": 0.35,
+  "tasa_4xx": 0.05,
+  "lenta_base": 0.05,
+  "lenta_incidente": 0.5,
+  "exito_base": 0.85,
+  "exito_incidente": 0.4,
+  "fds_base": [150, 200],
+  "fds_extra_incidente": 900,
+  "cpu_normal": [30, 85],
+  "cpu_incidente": [70, 98],
+  "dns_ms_normal": [1, 15],
+  "dns_ms_incidente": [150, 400],
+  "threads_extra_incidente": 60,
+  "lag_extra_incidente": 5000
+}

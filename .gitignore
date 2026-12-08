@@ -1,0 +1,9 @@
+*.pem
+.env
+eft.env
+.aws/
+venv/
+__pycache__/
+*.log
+*.csv
+.~lock.*

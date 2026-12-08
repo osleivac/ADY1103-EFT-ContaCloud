@@ -1,0 +1,20 @@
+# prometheus.yml · EFT
+# Configuración base. Cada job indica de dónde Prometheus recolecta métricas.
+# Puedes añadir comentarios y jobs, pero mantén la indentación de dos espacios.
+
+global:
+  scrape_interval: 15s       # cada cuánto se recolectan las métricas
+  evaluation_interval: 15s   # cada cuánto se evalúan las reglas
+
+scrape_configs:
+  # Prometheus se monitorea a sí mismo.
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  # Simulador de incidente de la EFT (simulador_incidente_eft.py), que actúa como exporter propio.
+  # Debe estar corriendo para que aparezca en UP. Las métricas de la instancia EC2 van por CloudWatch.
+  - job_name: "simulador_negocio"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["localhost:8000"]

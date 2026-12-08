@@ -1,0 +1,21 @@
+# Consultas PromQL - EFT ADY1103 - ContaCloud SpA
+# Ejecutar en Prometheus (http://<IP-EC2>:9090) > Graph.
+# Las 01, 03 y 04 siguen la causa raiz (descriptores, hilos y DNS).
+
+# 01 - Fuga de descriptores de archivo
+max by (rubro) (max_over_time(process_fds_open[5m]))
+
+# 02 - Latencia p95 por endpoint
+histogram_quantile(0.95, sum by (le, endpoint) (rate(http_request_duration_seconds_bucket[5m])))
+
+# 03 - Hilos activos
+max by (rubro) (process_threads)
+
+# 04 - Resolución DNS (causa raíz)
+max by (rubro) (network_dns_resolution_ms)
+
+# 05 - Tasa de errores 5xx
+sum by (rubro) (rate(http_requests_total{status_code=~"5.."}[5m])) / sum by (rubro) (rate(http_requests_total[5m]))
+
+# 06 - CPU del proceso
+avg by (rubro) (process_cpu_usage_percent)
