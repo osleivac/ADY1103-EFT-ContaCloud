@@ -20,9 +20,13 @@ https://github.com/user-attachments/assets/0f4f932d-ec14-4be8-b7eb-287f010396d6
 | Dashboard | Video |
 |---|---|
 | Infraestructura (Prometheus/Grafana) | [Ver](evidencias/dashboards_dinamicos/infra_EFT_ADY1103_ventana_20261205.mp4) |
+https://github.com/user-attachments/assets/0e16331d-3e6a-4295-84b8-a5021521f193
 | Negocio | [Ver](evidencias/dashboards_dinamicos/negocio_EFT_ADY1103_ventana_20261205.mp4) |
+https://github.com/user-attachments/assets/313ced0e-cf34-4e79-8a8b-76753dad516f
 | Costos y pérdidas | [Ver](evidencias/dashboards_dinamicos/costos_EFT_ADY1103_ventana_20261205.mp4) |
+https://github.com/user-attachments/assets/aa34c6d7-069a-4788-bfff-188ba1571c31
 | CloudWatch unificado | [Ver](evidencias/dashboards_dinamicos/cloudwatch_EFT_ADY1103_ventana_20261205.mp4) |
+https://github.com/user-attachments/assets/9fc3a7a9-00ba-4b98-b0a0-a122e2539bd9
 
 ## Estructura del repositorio
 
