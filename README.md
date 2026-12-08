@@ -12,7 +12,7 @@
 |---|---|
 | Informe técnico (PDF) | [Abrir](docs/%5B20261208%5D_Informe_EFT_ADY1103_Oscar_Leiva_Cessap.pdf) |
 | Presentación (PDF) | [Abrir](docs/%5B20261208%5D_Presentacion_EFT_ADY1103_Oscar_Leiva_Cessap.pdf) |
-| Video de la presentación | [Ver](docs/%5B20261208%5D_Video_Presentacion_EFT_ADY1103_Oscar_Leiva_Cessap.mp4) |
+| Video de la presentación | [Ver](https://github.com/osleivac/ADY1103-EFT-ContaCloud/raw/refs/heads/main/docs/%5B20261208%5D_Video_Presentacion_EFT_ADY1103_Oscar_Leiva_Cessap.mp4) |
 
 ## Evidencias dinámicas (dashboards reaccionando al incidente)
 
